@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.db
+*.backup
+*.backup_*
+*.bak
+backups/
+logs/
+*_patch.py
+oxide_*_patch.py
+oxide_clean_missions.py
